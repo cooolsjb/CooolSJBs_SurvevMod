@@ -24,6 +24,21 @@ export interface ReverbDef {
 
 const Sounds: Record<string, Record<string, SoundDef>> = {
     players: {   
+        aug_01: {
+            path: "audio/guns/aug_01.mp3",
+            volume: 1,
+            maxInstances: 5,
+        },
+        aug_reload_01: {
+            path: "audio/guns/aug_reload_01.mp3",
+            volume: 1,
+            maxInstances: 5,
+        },
+        aug_switch_01: {
+            path: "audio/guns/aug_switch_01.mp3",
+            volume: 1,
+            maxInstances: 5,
+        },
         ar15_01: {
             path: "audio/guns/ar15_01.mp3",
             volume: 1,

@@ -23,6 +23,20 @@ export interface BulletDef {
 }
 
 export const BaseDefs: Record<string, BulletDef> = {
+    bullet_aug: {
+        type: "bullet",
+        damage: 13,
+        obstacleDamage: 1,
+        falloff: 0.8,
+        distance: 185,
+        speed: 110,
+        variance: 0,
+        shrapnel: false,
+        suppressed: false,
+        tracerColor: "556mm",
+        tracerWidth: 0.1,
+        tracerLength: 0.9,
+    },
     bullet_shak12: {
         type: "bullet",
         damage: 30,
