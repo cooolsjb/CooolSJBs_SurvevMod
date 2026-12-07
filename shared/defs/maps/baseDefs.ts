@@ -283,6 +283,11 @@ export const Main: MapDef = {
             { name: "groza", count: 1, weight: 0.8 },
             { name: "scout_elite", count: 1, weight: 0.1 },
             { name: "vss", count: 1, weight: 0.1 }, // !
+            //cooolmod
+            { name: "tbp12", count: 1, weight: 0.075 },
+            { name: "aug", count: 1, weight: 0.7 },
+            { name: "ak12", count: 1, weight: 0.7 },
+            { name: "deagle", count: 1, weight: 0.01 },
         ],
         tier_police: [
             { name: "scar", count: 1, weight: 0.5 },
@@ -320,6 +325,11 @@ export const Main: MapDef = {
             { name: "chest03", count: 1, weight: 0.25 },
             { name: "4xscope", count: 1, weight: 0.5 },
             { name: "8xscope", count: 1, weight: 0.25 },
+            //cooolmod
+            { name: "aug", count: 1, weight: 1 },
+            { name: "ak12", count: 1, weight: 1 },
+            { name: "ar15", count: 1, weight: 0.15 },
+            { name: "tbp12", count: 1, weight: 0.2 },
         ],
         tier_conch: [
             { name: "outfitAqua", count: 1, weight: 1 },
@@ -331,7 +341,7 @@ export const Main: MapDef = {
         tier_hatchet: [
             { name: "vector", count: 1, weight: 0.4 },
             { name: "bar", count: 1, weight: 0.25 },
-            { name: "mp220", count: 1, weight: 0.15 },
+            { name: "tbp12", count: 1, weight: 0.15 },
             { name: "pkp", count: 1, weight: 0.01 },
             { name: "m249", count: 1, weight: 0.01 },
             { name: "m9", count: 1, weight: 0.01 },
@@ -808,7 +818,18 @@ export const Main: MapDef = {
             { name: "garand", count: 1, weight: 0.02 },
             { name: "m9", count: 1, weight: 0.01 },
         ],
-        tier_knives: [],
+        tier_knives: [
+            { name: "tier_katanas", count: 1, weight: 2 },
+            { name: "woodaxe", count: 1, weight: 5 },
+            { name: "fireaxe", count: 1, weight: 0.5 },
+            { name: "naginata", count: 1, weight: 0.5 },
+            { name: "hook", count: 1, weight: 1 },
+            { name: "pan", count: 1, weight: 0.2 },
+            { name: "cutlass", count: 1, weight: 2 },
+            { name: "spade_gardening", count: 1, weight: 2 },
+            { name: "kukri", count: 1, weight: 2 },
+            { name: "crowbar", count: 1, weight: 3 },
+        ],
     },
     mapGen: {
         map: {
@@ -937,6 +958,7 @@ export const Main: MapDef = {
                 warehouse_complex_01: 1,
                 chest_01: 1,
                 chest_03: { odds: 0.2 },
+                mil_crate_01: { odds: 0.5 },
                 mil_crate_02: { odds: 0.25 },
                 tree_02: 3,
                 teahouse_complex_01su: {
