@@ -353,6 +353,28 @@ export interface ExplotionDef {
 }
 
 const ExplosionEffectDefs: Record<string, ExplotionDef> = {
+    tomato_grenade: {
+        burst: {
+            particle: "explosionBurst",
+            scale: 0.75,
+            sound: {
+                grass: "explosion_05",
+                water: "explosion_02",
+            },
+        },
+        scatter: {
+            particle: "tomato_impact",
+            count: 8,
+            speed: {
+                min: 5,
+                max: 25,
+            },
+        },
+        rippleCount: 10,
+        shakeStr: 0.1,
+        shakeDur: 0.2,
+        lifetime: 1.2,
+    },
     frag: {
         burst: {
             particle: "explosionBurst",

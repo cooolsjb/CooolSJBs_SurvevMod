@@ -11,6 +11,13 @@ export const UnlockDefs: Record<UnlockDefKey, UnlockDef> = {
         type: "unlock",
         name: "standard-issue",
         unlocks: [
+            "outfitAurora",
+            "outfitGD",
+            "outfitMod",
+            "outfitMaintainer",
+            "outfitDev",
+            "karambit_borealis",
+            "naginata_glory",
             "outfitBase",
             "fists",
             "heal_basic",

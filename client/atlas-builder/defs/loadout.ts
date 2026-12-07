@@ -514,6 +514,7 @@ export const LoadoutAtlas: AtlasDef = {
         "loot/loot-weapon-shak12.svg",
         "loot/loot-weapon-aug.svg",
         "loot/loot-weapon-tbp12.svg",
+        "loot/loot-weapon-potato-gl.svg",
         "guns/gun-g36c-01.svg",
         "guns/gun-sl8-01.svg",
         "guns/gun-ar50-01.svg",
